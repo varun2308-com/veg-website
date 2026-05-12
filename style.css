@@ -1,0 +1,620 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+.navbar{
+    width: 100%;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.linkitems{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.menu{
+    display: none;
+}
+
+.dropdown{
+    width: 100%;
+    background-color: white;
+    max-height: 0px;
+    overflow: hidden;
+    transition: 0.5s;
+}
+
+#menubtn:checked ~ .dropdown{
+    transition: 1s;
+    max-height: 500px;
+}      
+
+#menubtn{
+    display: none;
+}
+
+.d-linkitems{
+    width: 100%;
+}
+
+.d-navitems{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.d-navitems .links{
+    font-size: 18px;
+}
+
+.searchicon a i{
+    color: black;
+}
+
+.d-linkitems .searchicon{
+    margin-top: 25px;
+    text-align: center;
+}
+
+.navitems{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.links{
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.container2{
+    width: 85%;
+    margin: auto;
+    margin-top: 30px;
+}
+
+.banner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.left{
+    width: 50%;
+}
+
+.heroimage img{
+    width: 100%;
+}
+
+.right{
+    width: 50%;
+}
+
+.heading{
+    font-size: 70px;
+    line-height: 85px;
+    color: #252525;
+}
+
+.color{
+    color: #ecad15;
+}
+
+.para{
+    margin-top: 25px;
+    font-size: 18px;
+    color: gray;
+    line-height: 30px;
+}
+
+.buttons{
+    margin-top: 35px;
+    display: flex;
+    gap: 20px;
+}
+
+.buybtn a,
+.buybtn1 a,
+.readbtn a,
+.sendbtn a,
+.subscribebtn a{
+    text-decoration: none;
+    padding: 14px 30px;
+    display: inline-block;
+    color: white;
+    font-size: 16px;
+}
+
+.buybtn a,
+.sendbtn a,
+.subscribebtn a{
+    background-color: #ecad15;
+}
+
+.readbtn a{
+    transition: 0.5s;
+    background-color: #252525;
+}
+
+.readbtn a:hover{
+    background-color: #ecad15;
+}
+
+.container3{
+    width: 80%;
+    margin: auto;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.carrotimage img{
+    width: 60px;
+}
+
+.title{
+    margin-top: 20px;
+    font-size: 50px;
+    color: #252525;
+}
+
+.aboutimage{
+    margin-top: 30px;
+}
+
+.aboutimage img{
+    width: 100%;
+}
+
+.abouttext{
+    width: 60%;
+    margin-top: 25px;
+    font-size: 18px;
+    color: gray;
+    line-height: 30px;
+}
+
+.container3 .readbtn{
+    margin-top: 50px;
+}
+
+.container4{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cards{
+    margin-top: 60px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card{
+    width: 230px;
+    padding: 25px 15px;
+    background-color: white;
+    border: 2px dotted black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 420px;
+}
+
+.cardimage{
+    height: 140px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cardimage img{
+    width: 100%;
+    height: 90%;
+    object-fit: contain;
+}
+
+.price{
+    margin-top: 20px;
+    font-size: 28px;
+}
+
+.name{
+    margin-top: 23px;
+    margin-bottom: 5px;
+    font-size: 24px;
+    height: 50px;
+    text-align: center;
+}
+
+.kg{
+    margin-top: 8px;
+    font-size: 30px;
+    color: #ecad15;
+}
+
+.cardtext{
+    height: 55px;
+    font-size: 20px;
+    margin-top: 15px;
+    color: gray;
+    line-height: 17px;
+    text-align: center;
+}
+
+.buybtn1{
+    transition: 0.5s;
+    margin-top: 20px;
+    background-color: #252525;
+    border-radius: 5px;
+}
+
+.buybtn1:hover{
+    background-color: #ecad15;
+}
+
+.container5{
+    padding: 100px 10px;
+    width: 100%;
+    margin: auto;
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f7f7f7;
+}
+
+.container6{
+    width: 80%;
+    margin: auto;
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.testimonial{
+    width: 100%;
+    margin-top: 50px;
+    background-color: white;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.testcenter{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.client{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.clientleft img{
+    width: 100%;
+}
+
+.clientname{
+    font-size: 28px;
+}
+
+.clienttext{
+    margin-top: 8px;
+    color: #ecad15;
+    font-size: 20px;
+}
+
+.review{
+    width: 100%;
+    margin-top: 30px;
+    font-size: 18px;
+    line-height: 30px;
+    color: gray;
+}
+
+.arrow{
+    width: 60px;
+    height: 60px;
+    background-color: #ecad15;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.arrow a i{
+    font-size: 30px;
+    color: white;
+}
+
+.tomato1{
+    position: absolute;
+    top: 40px;
+    left: -80px;
+}
+
+.tomato2{
+    position: absolute;
+    bottom: -150px;
+    right: -80px;
+}
+
+.container7{
+    width: 100%;
+    margin: auto;
+    margin-top: 100px;
+    padding: 100px 80px;
+    background-color: #f7f7f7;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.contactbox{
+    width: 100%;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.leftcontact{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input,
+.message,
+.footerinput{
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.message{
+    height: 150px;
+    resize: none;
+}
+
+.rightcontact{
+    width: 50%;
+}
+
+.rightcontact iframe{
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 10px;
+}
+
+.container8{
+    width: 100%;
+    margin: auto;
+    padding: 100px 80px;
+    background-color: #252525;
+}
+
+.footerboxes{
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: space-between;    
+}
+
+.footerbox{
+    min-width: 200px;
+}
+
+.footerbox a{
+    display: flex;
+    text-decoration: none;
+    align-items: center;
+    color: white;
+    gap: 10px;
+}
+
+.footerbox a i{
+    margin-top: 13px;
+}
+
+.footertitle{
+    color: white;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+.footertext{
+    color: #d3d3d3;
+    margin-top: 15px;
+    font-size: 17px;
+}
+
+.footerinput{
+    margin-top: 10px;
+}
+
+.subscribebtn{
+    margin-top: 20px;
+}
+
+@media (max-width:769px){
+
+    .navbar{
+        padding: 20px 30px;
+    }
+
+    .menu{
+        display: block;
+    }
+
+    .linkitems{
+        display: none;
+    }
+
+    .heading{
+        font-size: 45px;
+        line-height: 60px;
+    }
+
+    .banner{
+        flex-direction: column;
+    }
+
+    .left,
+    .right{
+        width: 100%;
+    }
+
+    .container3{
+        width: 90%;
+    }
+
+    .container3 .abouttext{
+        width: 100%;
+    }
+
+    .abouttext{
+        width: 80%;
+    }
+
+    .cards{
+        gap: 25px;
+    }
+
+    .price{
+        margin-top: 10px;
+        font-size: 20px;
+    }
+
+    .name{
+        font-size: 20px;
+        height: 45px;
+    }
+
+    .kg{
+        margin-top: 2px;
+        font-size: 18px;
+    }
+
+    .cardtext{
+        font-size: 12px;
+        margin-top: 8px;
+    }
+
+    .cardimage{
+        width: 70px;
+    }
+
+    .card{
+        width: 170px;
+    }
+
+    .card .buybtn1 a{
+        padding: 10px 17px;
+        font-size: 12px;
+    }
+
+    .arrow{
+        display: none;
+    }
+
+    .container6{
+        width: 100%;
+    }
+
+    .testimonial{
+        justify-content: start;
+        width: 90%;
+    }
+
+    .testcenter{
+        width: 100%;
+         align-items: flex-start;
+    }
+
+    .client{
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .clientleft img{
+        width: 100%;
+    }
+
+    .tomato1,.tomato2{
+        display: none;
+    }
+
+    .container7{
+        padding: 100px 10px;
+    }
+
+    .contactbox{
+        flex-wrap: wrap;
+    }
+
+    .container8{
+        padding: 70px 50px;
+    }
+
+    .leftcontact{
+        width: 100%;
+    }
+
+    .rightcontact{
+        width: 100%;
+        height: 300px;
+    }
+
+    .footertitle{
+        margin-bottom: 10px;
+    }
+}
+
+@media (min-width:375px) and (max-width:426px){
+    .card{
+        width: 150px;
+    }
+}
+
+@media (max-width:375px) {
+    .card{
+        width: 120px;
+    }
+}
